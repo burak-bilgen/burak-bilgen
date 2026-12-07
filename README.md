@@ -27,7 +27,7 @@ It works offline and syncs through your private iCloud database. I split the app
 
 <br>
 
-<a href="https://github.com/burak-bilgen/GoodFindGame"><img src="assets/good-find.svg" width="100%" alt="02 / Good Find: Buy, Fix &amp; Sell — Find the value others missed."></a>
+<a href="https://github.com/burak-bilgen/GoodFind"><img src="assets/good-find.svg" width="100%" alt="02 / Good Find: Buy, Fix &amp; Sell — Find the value others missed."></a>
 
 A cheap listing isn't always a bargain. In **Good Find: Buy, Fix & Sell**, you build a secondhand trading business by checking items, uncovering faults, choosing repairs, and negotiating a resale. The final receipt tells you whether the deal was actually worth it.
 
@@ -37,7 +37,7 @@ I built the simulation separately from the SwiftUI screens. It handles prices, r
 
 `Swift 6` `SwiftUI` `Simulation` `Local persistence`
 
-[Repository ↗](https://github.com/burak-bilgen/GoodFindGame) &nbsp; · &nbsp; [Simulation code](https://github.com/burak-bilgen/GoodFindGame/tree/main/ProjectFlip/Simulation) &nbsp; · &nbsp; [Save system](https://github.com/burak-bilgen/GoodFindGame/tree/main/ProjectFlip/Persistence)
+[Repository ↗](https://github.com/burak-bilgen/GoodFind) &nbsp; · &nbsp; [Simulation code](https://github.com/burak-bilgen/GoodFind/tree/main/ProjectFlip/Simulation) &nbsp; · &nbsp; [Save system](https://github.com/burak-bilgen/GoodFind/tree/main/ProjectFlip/Persistence)
 
 <sub>In development · iOS 26+ · Not yet on the App Store</sub>
 
@@ -67,7 +67,7 @@ A banking demo built around a difficult distinction: a missing response doesn't 
 
 A forecast is more useful when it helps you choose when to leave or what to wear. ForeWiz uses WeatherKit data to suggest activities, clothing, and suitable times to head outside. Its WizPath package adds MapKit routes with weather along the journey and departure-time comparisons. The scoring and planning logic is kept separate from the interface for testing.
 
-### [Murmur](https://github.com/burak-bilgen/SleepNarrator) · Fall asleep to something interesting
+### [TopicCast](https://github.com/burak-bilgen/TopicCast) · Fall asleep to something interesting
 
 Type a topic and an on-device model retells real Wikipedia articles in a calm voice, spoken with Kokoro TTS. Writing and speech stay on the phone. A prototype for iOS 26.
 
