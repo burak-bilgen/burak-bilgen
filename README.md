@@ -67,7 +67,7 @@ A banking demo built around a difficult distinction: a missing response doesn't 
 
 A forecast is more useful when it helps you choose when to leave or what to wear. ForeWiz uses WeatherKit data to suggest activities, clothing, and suitable times to head outside. Its WizPath package adds MapKit routes with weather along the journey and departure-time comparisons. The scoring and planning logic is kept separate from the interface for testing.
 
-### [TopicCast](https://github.com/burak-bilgen/TopicCast) · Fall asleep to something interesting
+### [TopicCast](https://github.com/burak-bilgen/TopicCast) · Any topic, narrated
 
 Type a topic and an on-device model retells real Wikipedia articles in a calm voice, spoken with Kokoro TTS. Writing and speech stay on the phone. A prototype for iOS 26.
 
