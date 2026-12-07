@@ -67,6 +67,10 @@ A banking demo built around a difficult distinction: a missing response doesn't 
 
 A forecast is more useful when it helps you choose when to leave or what to wear. ForeWiz uses WeatherKit data to suggest activities, clothing, and suitable times to head outside. Its WizPath package adds MapKit routes with weather along the journey and departure-time comparisons. The scoring and planning logic is kept separate from the interface for testing.
 
+### [Murmur](https://github.com/burak-bilgen/SleepNarrator) · Fall asleep to something interesting
+
+Type a topic and an on-device model retells real Wikipedia articles in a calm voice, spoken with Kokoro TTS. Writing and speech stay on the phone. A prototype for iOS 26.
+
 ### [DeFilms](https://github.com/burak-bilgen/DeFilms) · Find a film you're in the mood for
 
 Movie discovery with TMDB, personal lists, and on-device recommendations through Apple Foundation Models. I paid attention to the details around browsing: search results arriving out of order, paginated feeds, and navigation between films and lists. It supports English, Turkish, and Arabic, including right-to-left layouts, with a fallback when the on-device model isn't available.
