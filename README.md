@@ -63,9 +63,11 @@ A banking demo built around a difficult distinction: a missing response doesn't 
 
 [Payment engine](https://github.com/burak-bilgen/EvaLedger/blob/main/EvaLedger/Core/Engine/PaymentEngine.swift) · [Recovery tests](https://github.com/burak-bilgen/EvaLedger/blob/main/EvaLedgerTests/Scenarios/Scenario4KilledMidFlightTests.swift)
 
-### [ForeWiz](https://github.com/burak-bilgen/ForeWiz) · Plan around the weather
+### [Brightout](https://github.com/burak-bilgen/ForeWiz) · Plan around the weather
 
-A forecast is more useful when it helps you choose when to leave or what to wear. ForeWiz uses WeatherKit data to suggest activities, clothing, and suitable times to head outside. Its WizPath package adds MapKit routes with weather along the journey and departure-time comparisons. The scoring and planning logic is kept separate from the interface for testing.
+A forecast is more useful when it helps you choose when to leave or what to wear. Brightout scores each hour of WeatherKit data for the activities you do, suggests clothing by how the weather will feel, and learns from a one-tap "too hot / too cold". Its WizPath package adds MapKit routes with weather along the journey and departure-time comparisons. The scoring and planning logic is kept separate from the interface for testing.
+
+[App Store](https://apps.apple.com/app/id6768601251) · [Repository ↗](https://github.com/burak-bilgen/ForeWiz)
 
 ### [TopicCast](https://github.com/burak-bilgen/TopicCast) · Any topic, narrated
 
